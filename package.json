@@ -1,0 +1,16 @@
+{
+  "name": "nomad-emulator",
+  "version": "1.0.0",
+  "description": "Nomad EFT Emulator for testing K8T-17056 fatal error display",
+  "main": "server.js",
+  "scripts": {
+    "start": "nodemon server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
